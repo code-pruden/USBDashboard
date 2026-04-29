@@ -1,0 +1,234 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj",
+        "projectName": "Device.Core",
+        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj",
+        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[10.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj",
+        "projectName": "USBDashboard.Desktop",
+        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj",
+        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
+                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj"
+              },
+              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj": {
+                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Avalonia.Fonts.Inter": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "AvaloniaUI.DiagnosticsSupport": {
+              "target": "Package",
+              "version": "[2.2.1, )"
+            },
+            "LiveChartsCore.SkiaSharpView.Avalonia": {
+              "target": "Package",
+              "version": "[2.1.0-dev-292, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
+        "projectName": "Device.Transport",
+        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
+        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
+                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[10.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

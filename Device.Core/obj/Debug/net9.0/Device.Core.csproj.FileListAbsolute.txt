@@ -1,0 +1,12 @@
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.deps.json
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.pdb
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.csproj.AssemblyReference.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.AssemblyInfoInputs.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.AssemblyInfo.cs
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.csproj.CoreCompileInputs.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\refint\Device.Core.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.pdb
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\ref\Device.Core.dll

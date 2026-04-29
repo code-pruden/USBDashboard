@@ -1,0 +1,15 @@
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\bin\Debug\net9.0\Device.Transport.deps.json
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\bin\Debug\net9.0\Device.Transport.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\bin\Debug\net9.0\Device.Transport.pdb
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\bin\Debug\net9.0\Device.Core.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\bin\Debug\net9.0\Device.Core.pdb
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.csproj.AssemblyReference.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.AssemblyInfoInputs.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.AssemblyInfo.cs
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.csproj.CoreCompileInputs.cache
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.T.ECA61988.Up2Date
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\refint\Device.Transport.dll
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\Device.Transport.pdb
+C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Transport\obj\Debug\net9.0\ref\Device.Transport.dll

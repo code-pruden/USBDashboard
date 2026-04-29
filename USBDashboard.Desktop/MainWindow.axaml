@@ -1,0 +1,72 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="clr-namespace:USBDashboard.Desktop.ViewModels"
+    xmlns:lvc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+    x:Class="USBDashboard.Desktop.MainWindow"
+    x:DataType="vm:MainWindowViewModel"
+    Title="USB Dashboard — Device Monitor"
+    Width="1400" Height="900"
+    Icon="/Assets/usb-cable.png"
+    >
+    <StackPanel Spacing="10" Margin="10">
+
+
+        <ItemsControl ItemsSource="{Binding AvailablePorts}">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:PortViewModel">
+
+
+                    <ToggleButton
+                        Content="{Binding ButtonText}"
+                        IsChecked="{Binding IsConnected, Mode=TwoWay}">
+                        <ToggleButton.Styles>
+                            <Style Selector="ToggleButton">
+                                <Setter Property="Background" Value="#9E9E9E"/>
+                            </Style>
+                            <Style Selector="ToggleButton:IsChecked">
+                                <Setter Property="Background" Value="#4CAF50"/>
+                            </Style>
+                        </ToggleButton.Styles>
+                    </ToggleButton>
+
+
+
+
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+
+        <!-- ✅ Connected devices (DeviceViewModel scope inside template) -->
+        <ItemsControl ItemsSource="{Binding Devices}">
+            <ItemsControl.ItemTemplate>
+
+                <!-- 🔴 THIS IS CRITICAL -->
+                <DataTemplate x:DataType="vm:DeviceViewModel">
+
+                    <StackPanel Spacing="6">
+
+                        <TextBlock
+                            Text="{Binding CurrentValue}"
+                            FontSize="16"/>
+
+                        <!-- ✅ Series binding is VALID here -->
+                        <lvc:CartesianChart
+                            Series="{Binding Series}"
+                            Height="200"
+                            LegendPosition="Hidden"/>
+
+                    </StackPanel>
+
+                </DataTemplate>
+
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+    </StackPanel>
+
+</Window>
+
+
+
