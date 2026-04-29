@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj": {}
+    "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/USBDashboard.Desktop/USBDashboard.Desktop.csproj": {}
   },
   "projects": {
-    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
+    "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj",
+        "projectUniqueName": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj",
         "projectName": "Device.Core",
-        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj",
-        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\obj\\",
+        "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj",
+        "packagesPath": "/Users/gregorypruden/.nuget/packages/",
+        "outputPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/gregorypruden/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -65,21 +65,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj": {
+    "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
+        "projectUniqueName": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj",
         "projectName": "Device.Transport",
-        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
-        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\obj\\",
+        "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj",
+        "packagesPath": "/Users/gregorypruden/.nuget/packages/",
+        "outputPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/gregorypruden/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -91,8 +91,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
-                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj"
+              "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj": {
+                "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj"
               }
             }
           }
@@ -134,21 +134,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj": {
+    "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/USBDashboard.Desktop/USBDashboard.Desktop.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj",
+        "projectUniqueName": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/USBDashboard.Desktop/USBDashboard.Desktop.csproj",
         "projectName": "USBDashboard.Desktop",
-        "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\USBDashboard.Desktop.csproj",
-        "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\USBDashboard.Desktop\\obj\\",
+        "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/USBDashboard.Desktop/USBDashboard.Desktop.csproj",
+        "packagesPath": "/Users/gregorypruden/.nuget/packages/",
+        "outputPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/USBDashboard.Desktop/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/gregorypruden/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -160,11 +160,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
-                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj"
+              "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj": {
+                "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj"
               },
-              "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj": {
-                "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj"
+              "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj": {
+                "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj"
               }
             }
           }
@@ -226,7 +226,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

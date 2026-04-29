@@ -1,12 +1,25 @@
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.deps.json
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.dll
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\bin\Debug\net9.0\Device.Core.pdb
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.csproj.AssemblyReference.cache
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.AssemblyInfoInputs.cache
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.AssemblyInfo.cs
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.csproj.CoreCompileInputs.cache
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.dll
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\refint\Device.Core.dll
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\Device.Core.pdb
-C:\Users\GregoryPruden\OneDrive - Gregory Pruden and Associates Inc\Documents\repos\Repos - Use This\repos\UsbDashboard\Device.Core\obj\Debug\net9.0\ref\Device.Core.dll
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/bin/Debug/net9.0/Device.Core.deps.json
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/bin/Debug/net9.0/Device.Core.dll
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/bin/Debug/net9.0/Device.Core.pdb
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.csproj.AssemblyReference.cache
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.AssemblyInfoInputs.cache
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.AssemblyInfo.cs
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.csproj.CoreCompileInputs.cache
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.dll
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/refint/Device.Core.dll
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/Device.Core.pdb
+C:/Users/GregoryPruden/OneDrive - Gregory Pruden and Associates Inc/Documents/repos/Repos - Use This/repos/UsbDashboard/Device.Core/obj/Debug/net9.0/ref/Device.Core.dll
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/bin/Debug/net9.0/Device.Core.deps.json
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/bin/Debug/net9.0/Device.Core.dll
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/bin/Debug/net9.0/Device.Core.pdb
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.csproj.AssemblyReference.cache
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.AssemblyInfoInputs.cache
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.AssemblyInfo.cs
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.csproj.CoreCompileInputs.cache
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.sourcelink.json
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.dll
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/refint/Device.Core.dll
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/Device.Core.pdb
+/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/obj/Debug/net9.0/ref/Device.Core.dll

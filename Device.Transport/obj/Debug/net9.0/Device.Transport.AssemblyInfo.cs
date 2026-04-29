@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Device.Transport")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d52d3d486a2cc5f00d631c8e325cdda419e75cb7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Device.Transport")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Device.Transport")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

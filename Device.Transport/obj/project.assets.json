@@ -1737,19 +1737,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\GregoryPruden\\.nuget\\packages\\": {}
+    "/Users/gregorypruden/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
+      "projectUniqueName": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj",
       "projectName": "Device.Transport",
-      "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\Device.Transport.csproj",
-      "packagesPath": "C:\\Users\\GregoryPruden\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Transport\\obj\\",
+      "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/Device.Transport.csproj",
+      "packagesPath": "/Users/gregorypruden/.nuget/packages/",
+      "outputPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Transport/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\GregoryPruden\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/gregorypruden/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -1761,8 +1761,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj": {
-              "projectPath": "C:\\Users\\GregoryPruden\\OneDrive - Gregory Pruden and Associates Inc\\Documents\\repos\\Repos - Use This\\repos\\UsbDashboard\\Device.Core\\Device.Core.csproj"
+            "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj": {
+              "projectPath": "/Users/gregorypruden/Documents/code/modusa.diy/usbdashboard-mac-test/Device.Core/Device.Core.csproj"
             }
           }
         }
@@ -1804,7 +1804,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
